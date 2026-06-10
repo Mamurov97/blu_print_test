@@ -201,8 +201,8 @@ class BluetoothPrinterService {
     // Pastda chap tomonda tovar ID ni qalin va katta chizish
     final idY = height - 50;
     // Qalin effekt uchun matnni bir necha marta chizish
-    for (int dx = 0; dx <= 1; dx++) {
-      for (int dy = 0; dy <= 1; dy++) {
+    for (int dx = 0; dx <= 0; dx++) {
+      for (int dy = 0; dy <= 0; dy++) {
         img.drawString(image, barcodeText, font: img.arial24, x: 10 + dx, y: idY + dy, color: img.ColorRgb8(0, 0, 0));
       }
     }
