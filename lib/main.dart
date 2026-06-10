@@ -119,7 +119,6 @@ class _BluetoothPrinterPageState extends State<BluetoothPrinterPage> {
       filialName: 'Farg\'ona',
       productName: 'Artel televizor',
       defectDate: '02.02.2026',
-      employee: 'G\'.Mamurov',
     );
 
     setState(() {
@@ -145,7 +144,6 @@ class _BluetoothPrinterPageState extends State<BluetoothPrinterPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            // Status card
             Card(
               color: _isConnected ? Colors.green[50] : Colors.blue[50],
               child: Padding(
@@ -169,7 +167,6 @@ class _BluetoothPrinterPageState extends State<BluetoothPrinterPage> {
             ),
             const SizedBox(height: 16),
 
-            // Scan button
             ElevatedButton.icon(
               onPressed: _isScanning ? null : _startScan,
               icon: const Icon(Icons.search),
@@ -177,7 +174,6 @@ class _BluetoothPrinterPageState extends State<BluetoothPrinterPage> {
             ),
             const SizedBox(height: 16),
 
-            // Device list
             Expanded(
               child: _scanResults.isEmpty
                   ? const Center(
@@ -204,7 +200,6 @@ class _BluetoothPrinterPageState extends State<BluetoothPrinterPage> {
                     ),
             ),
 
-            // Print controls (only visible when connected)
             if (_isConnected) ...[
               const Divider(height: 32),
               ElevatedButton.icon(
